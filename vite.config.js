@@ -91,6 +91,7 @@ function espnApiPlugin() {
 
 export default defineConfig({
   plugins: [react(), tailwindcss(), espnApiPlugin()],
+  base: '/liga-nacional-futbolistas-colombianos/',
   server: {
     port: 5173,
     strictPort: true,

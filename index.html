@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
-    <link rel="icon" type="image/jpeg" href="/liga-nacional-futbolistas.jpeg" />
+    <link rel="icon" type="image/jpeg" href="%BASE_URL%liga-nacional-futbolistas.jpeg" />
     <title>Liga Nacional de Futbolistas Colombianos</title>
   </head>
   <body>
@@ -21,6 +21,17 @@
     <noscript>
       <p style="padding:1rem;background:#060912;color:#f8fafc;font-family:system-ui,sans-serif">Activa JavaScript para ver el portal de Fútbol Colombiano.</p>
     </noscript>
+    <script>
+      const redirect = sessionStorage.redirect
+      delete sessionStorage.redirect
+      if (redirect && redirect !== location.href) {
+        history.replaceState(null, '', redirect)
+      } else if (location.search.startsWith('?/')) {
+        const route = location.search.slice(2).replace(/~and~/g, '&')
+        const destination = '%BASE_URL%' + route + location.hash
+        history.replaceState(null, '', destination)
+      }
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

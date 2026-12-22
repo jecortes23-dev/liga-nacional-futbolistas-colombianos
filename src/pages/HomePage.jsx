@@ -100,7 +100,7 @@ export default function HomePage() {
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link to="/proyecto" className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 font-semibold text-ink transition-colors hover:bg-accent-strong">
-                Conoce el proyecto <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                Conoces un club? Registrate <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link to="/noticias" className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-medium transition-colors hover:border-accent/60 hover:bg-white/10">
                 Ver noticias
@@ -112,7 +112,7 @@ export default function HomePage() {
           </div>
           <div className="mx-auto w-full max-w-sm rounded-3xl border border-accent/20 bg-black/30 p-5 sm:p-7">
             <img
-              src="/liga-nacional-futbolistas.jpeg"
+              src={`${import.meta.env.BASE_URL}liga-nacional-futbolistas.jpeg`}
               alt="Escudo de la Liga Nacional de Futbolistas Colombianos"
               className="mx-auto aspect-square w-full rounded-2xl object-cover"
             />

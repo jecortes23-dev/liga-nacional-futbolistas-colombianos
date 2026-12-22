@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { to: '/proyecto', label: 'El proyecto' },
   { to: '/futbolistas', label: 'Futbolistas' },
   { to: '/noticias', label: 'Noticias' },
+  { to: '/contacto', label: 'Contacto' },
 ]
 
 const linkClass = ({ isActive }) =>
@@ -21,7 +22,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/" className="flex min-w-0 items-center gap-3" aria-label="Inicio de la Liga Nacional de Futbolistas Colombianos">
           <img
-            src="/liga-nacional-futbolistas.jpeg"
+            src={`${import.meta.env.BASE_URL}liga-nacional-futbolistas.jpeg`}
             alt=""
             className="h-10 w-10 shrink-0 rounded-full object-cover ring-1 ring-accent/50"
           />

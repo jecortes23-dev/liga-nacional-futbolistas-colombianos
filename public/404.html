@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirigiendo...</title>
+  </head>
+  <body>
+    <script>
+      const base = '/liga-nacional-futbolistas-colombianos/'
+      const path = location.pathname.startsWith(base)
+        ? location.pathname.slice(base.length)
+        : location.pathname.replace(/^\/+/, '')
+      const destination = base + '?/' + path + location.search + location.hash
+      location.replace(destination)
+    </script>
+  </body>
+</html>

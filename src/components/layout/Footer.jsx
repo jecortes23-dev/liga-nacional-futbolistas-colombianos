@@ -4,6 +4,7 @@ const LINKS = [
   { to: '/proyecto', label: 'El proyecto' },
   { to: '/futbolistas', label: 'Futbolistas' },
   { to: '/noticias', label: 'Noticias' },
+  { to: '/contacto', label: 'Contacto' },
 ]
 
 export default function Footer() {

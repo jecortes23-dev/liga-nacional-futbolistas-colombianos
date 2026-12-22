@@ -7,6 +7,7 @@ import ProjectPage from './pages/ProjectPage'
 import PlayersPage from './pages/PlayersPage'
 import NewsPage from './pages/NewsPage'
 import NewsArticlePage from './pages/NewsArticlePage'
+import ContactPage from './pages/ContactPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
             <Route path="futbolistas" element={<PlayersPage />} />
             <Route path="noticias" element={<NewsPage />} />
             <Route path="noticias/:slug" element={<NewsArticlePage />} />
+            <Route path="contacto" element={<ContactPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
